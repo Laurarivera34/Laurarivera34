@@ -10,4 +10,4 @@ My current research examines the effects of intergovernmental fiscal transfers o
 
 - 💻 Programming: R, Python and Stata.
 - 📄 Research and applied economics projects available in my repositories.
-- 📫 You can contact me through [LinkedIn](YOUR_LINKEDIN_URL).
+- 📫 You can contact me through [LinkedIn](www.linkedin.com/in/laurariverasanabria).
